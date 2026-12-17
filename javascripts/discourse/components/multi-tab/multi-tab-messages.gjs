@@ -4,7 +4,7 @@ import { action } from "@ember/object";
 import { service } from "@ember/service";
 import { optionalRequire } from "discourse/lib/utilities";
 import DMenu from "float-kit/components/d-menu";
-import dIcon from "discourse-common/helpers/d-icon";
+import dIcon from "discourse/ui-kit/helpers/d-icon";
 import ChatIcon from "../messages/chat-icon";
 import MessagesIcon from "../messages/messages-icon";
 

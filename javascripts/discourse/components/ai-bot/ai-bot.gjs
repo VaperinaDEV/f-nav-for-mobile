@@ -5,7 +5,7 @@ import { getOwner } from "@ember/application";
 import { on } from "@ember/modifier";
 import getURL from "discourse/lib/get-url";
 import DButton from "discourse/ui-kit/d-button";
-import dIcon from "discourse-common/helpers/d-icon";
+import dIcon from "discourse/ui-kit/helpers/d-icon";
 import { i18n } from "discourse-i18n";
 
 const AI_CONVERSATIONS_PANEL = "ai-conversations";
