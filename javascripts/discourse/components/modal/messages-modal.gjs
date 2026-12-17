@@ -4,20 +4,20 @@ import { service } from "@ember/service";
 import { action } from "@ember/object";
 import { on } from "@ember/modifier";
 import { htmlSafe } from "@ember/template";
-import replaceEmoji from "discourse/helpers/replace-emoji";
-import dirSpan from "discourse/helpers/dir-span";
-import formatDate from "discourse/helpers/format-date";
+import replaceEmoji from "discourse/ui-kit/helpers/d-replace-emoji";
+import dirSpan from "discourse/ui-kit/helpers/d-dir-span";
+import formatDate from "discourse/ui-kit/helpers/d-format-date";
 import { ajax } from "discourse/lib/ajax";
 import { fn, concat } from "@ember/helper";
 import { and, or, eq } from "truth-helpers";
-import concatClass from "discourse/helpers/concat-class";
-import { renderAvatar } from "discourse/helpers/user-avatar";
-import loadingSpinner from "discourse/helpers/loading-spinner";
+import concatClass from "discourse/ui-kit/helpers/d-concat-class";
+import { renderAvatar } from "discourse/ui-kit/helpers/d-user-avatar";
+import loadingSpinner from "discourse/ui-kit/helpers/d-loading-spinner";
 import Composer from "discourse/models/composer";
-import dIcon from "discourse-common/helpers/d-icon";
+import dIcon from "discourse/ui-kit/helpers/d-icon";
 import DModal from "discourse/components/d-modal";
 import DButton from "discourse/components/d-button";
-import getURL from "discourse-common/lib/get-url";
+import getURL from "discourse/lib/get-url";
 import { i18n } from "discourse-i18n";
 
 export default class MessageModal extends Component {

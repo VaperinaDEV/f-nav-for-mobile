@@ -1,8 +1,8 @@
 import Component from "@glimmer/component";
 import { service } from "@ember/service";
 import DButton from "discourse/components/d-button";
-import icon from "discourse-common/helpers/d-icon";
-import getURL from "discourse-common/lib/get-url";
+import icon from "discourse/ui-kit/helpers/d-icon";
+import getURL from "discourse/lib/get-url";
 import { optionalRequire } from "discourse/lib/utilities";
 import { i18n } from "discourse-i18n";
 
